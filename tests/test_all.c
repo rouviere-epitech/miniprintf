@@ -1,7 +1,7 @@
 #include <criterion/criterion.h>
 #include <criterion/redirect.h>
 #include "../include/bsprintf.h"
-#include "../include/my.h"
+#include "../myprintf.h"
 
 void redirect_all_std(void)
 {
