@@ -1,3 +1,9 @@
+/*
+** EPITECH PROJECT, 2025
+** disp_stdarg.c
+** File description:
+** Displays either a string, a int or a char.
+*/
 #include <criterion/criterion.h>
 #include <criterion/redirect.h>
 #include "../include/bsprintf.h"
