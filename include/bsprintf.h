@@ -7,7 +7,5 @@
 */
 #ifndef MY
     #define MY
-int sum_numbers(int n, ...);
-int sum_strings_length(int n, ...);
-void disp_stdarg(char *s, ...);
+int mini_printf(const char *format, ...);
 #endif /*  MY */
