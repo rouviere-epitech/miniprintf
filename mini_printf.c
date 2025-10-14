@@ -51,18 +51,3 @@ int mini_printf(const char *format, ...)
     va_end(list);
     return 0;
 }
-
-int main(void)
-{
-    char str [6];
-    char str2 [8];
-    int nb = 21;
-
-    my_strcpy(str, "world");
-    mini_printf("Hello %s\n", str);
-    my_putchar('\n');
-    mini_printf("If you multiple %d by %d, the result is %i.\n", nb, 2, nb * 2);
-    my_putchar('\n');
-    my_strcpy(str2, "Epitech");
-    mini_printf("The word %%%s%% has %i characters.\n", str2, my_strlen(str2));
-}
