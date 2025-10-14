@@ -32,8 +32,6 @@ void verif_pourcent(const char *format, int i)
 
 void verif(const char *format, int i)
 {
-    if (format[i] == '\\' || format[i + 1] == 'n')
-        my_putchar('\n');
     if (format[i] == '%' && format[i + 1] == '%')
         verif_pourcent(format, i);
 }
