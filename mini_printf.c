@@ -38,7 +38,7 @@ void verif(const char *format, int i)
         verif_pourcent(format, i);
 }
 
-void mini_printf(const char *format, ...)
+int mini_printf(const char *format, ...)
 {
     va_list list;
 
@@ -51,4 +51,5 @@ void mini_printf(const char *format, ...)
         verif(format, i);
     }
     va_end(list);
+    return 0;
 }
